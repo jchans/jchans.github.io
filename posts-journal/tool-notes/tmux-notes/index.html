@@ -13,6 +13,9 @@
   </head>
   <body>
     <div class="page-container">
+      <div class="site-title">老翰記事本</div>
+      <div class="site-subtitle">首頁是名片，其他是草稿</div>
+
       <div class="site-categories">
         <!-- <div class="cat-item item-selected"> -->
         <div class="cat-item">
@@ -32,6 +35,7 @@
         </div>
       </div>
       <h1>Tmux 使用備忘</h1>
+
       <main><h2>Start tmux at terminal start</h2>
 <p>ref: <a href="https://unix.stackexchange.com/questions/43601/how-can-i-set-my-default-shell-to-start-up-tmux">How can I set my default shell to start up tmux</a></p>
 <pre><code>if command -v tmux &amp;&gt; /dev/null &amp;&amp; [ -n &quot;$PS1&quot; ] &amp;&amp; [[ ! &quot;$TERM&quot; =~ screen ]] &amp;&amp; [[ ! &quot;$TERM&quot; =~ tmux ]] &amp;&amp; [ -z &quot;$TMUX&quot; ]; then
