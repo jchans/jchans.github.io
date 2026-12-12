@@ -10,6 +10,16 @@ tag: post
 
 就我目前的寫作習慣與整理檔案的方式，也許 Eleventy 對我來說是比較適合的工具？
 
+### 文章中放圖片
+
+```
+![A wizard commanding the pen to write](/assets/images/by-date/2026/LaohansTRPG_2026_cover.jpg)
+```
+
+結果：
+
+![A wizard commanding the pen to write](/assets/images/by-date/2026/LaohansTRPG_2026_cover.jpg)
+
 ### 測試 Quote
 
 寫法參考： https://css-tricks.com/blockquote-bulge/
