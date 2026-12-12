@@ -25,6 +25,15 @@ h1 {
   font-style: normal;
 }
 
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #ccc;
+  margin: 1rem 0;
+  padding: 0;
+}
+
 /* Code below to be checked */
 
 html {
@@ -34,6 +43,8 @@ html {
 img {
   width: 100%;
   height: auto;
+
+  border-radius: 5px;
 }
 
 body {
@@ -82,6 +93,8 @@ pre {
   margin: 0;
   padding: 1rem;
 
+  border-radius: 5px;
+
   overflow-x: auto;
   background: #333333;
 }
@@ -93,6 +106,8 @@ blockquote {
   margin: 0;
   padding: 1rem;
   background: #dddddd;
+
+  border-radius: 5px;
 }
 blockquote,
 p {
@@ -151,11 +166,12 @@ blockquote p:last-child {
 .site-categories {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
 
   /* margin-left: 0.1rem;
   margin-right: 0.1rem; */
   width: 100%;
-  /* border-radius: 5px; */
+  border-radius: 5px;
 
   /* background: CadetBlue; */
   background-color: #7e83a0;
@@ -213,15 +229,6 @@ blockquote p:last-child {
   margin: 0.5rem;
 }
 
-hr {
-  display: block;
-  height: 1px;
-  border: 0;
-  border-top: 1px solid #ccc;
-  margin: 1rem 0;
-  padding: 0;
-}
-
 .image-frame {
   width: 10rem;
 
@@ -263,5 +270,9 @@ hr {
 
   .content-block {
     flex: unset;
+  }
+
+  img {
+    width: 100%;
   }
 }
