@@ -1,10 +1,10 @@
 ---
-title: 記事
+title: 雜記
 date: 2025-11-20
 show: false
 ---
 
-每天的想法雜記
+想法雜記， 2026-12-12 之後再繼續每天寫看看
 
 {% for journal in collections.journal reversed %}
 

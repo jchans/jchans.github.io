@@ -1,16 +1,18 @@
 ---
-title: 備忘
+title: 管理備忘
 preview: 一些寫法的備忘
 tag: post
 ---
 
-## 摘要
+紀錄一些這個網誌的使用上的備忘
 
-放一些這個網誌的使用上的備忘。
+---
+
+## 摘要
 
 就我目前的寫作習慣與整理檔案的方式，也許 Eleventy 對我來說是比較適合的工具？
 
-### 文章中放圖片
+## 文章中放圖片
 
 ```
 ![A wizard commanding the pen to write](/assets/images/by-date/2026/LaohansTRPG_2026_cover.jpg)
@@ -20,7 +22,7 @@ tag: post
 
 ![A wizard commanding the pen to write](/assets/images/by-date/2026/LaohansTRPG_2026_cover.jpg)
 
-### 測試 Quote
+## 測試 Quote
 
 寫法參考： https://css-tricks.com/blockquote-bulge/
 
@@ -37,7 +39,7 @@ tag: post
 
 看來是段落？
 
-### 測試 Code Block
+## 測試 Code Block
 
 寫法參考： https://css-tricks.com/considerations-styling-pre-tag/
 
@@ -46,7 +48,7 @@ sudo apt update
 sudo apt upgrade
 ```
 
-### 列出文章
+## 列出文章
 
 https://www.11ty.dev/docs/collections/
 

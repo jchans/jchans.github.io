@@ -1,5 +1,5 @@
 ---
-title: Hans' Stuff
+<!-- title: 老翰記事本 -->
 ---
 
 <!doctype html>
@@ -19,6 +19,9 @@ title: Hans' Stuff
   </head>
   <body>
     <div class="page-container">
+      <div class="site-title">老翰記事本</div>
+      <div class="site-subtitle">首頁是名片，其他是草稿</div>
+
       <div class="site-categories">
         <!-- <div class="cat-item item-selected"> -->
         <div class="cat-item">
@@ -38,6 +41,7 @@ title: Hans' Stuff
         </div>
       </div>
       <h1>{{ title | default: "Hans' Notes"}}</h1>
+
       <main>{{ content }}</main>
       <hr />
       <a href="{{ '/' | url }}">回首頁</a>
