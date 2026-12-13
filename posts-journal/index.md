@@ -26,4 +26,4 @@ show: false
 
 ---
 
-## [全部文章清單](index-all)
+## [全部雜記清單](index-all)
