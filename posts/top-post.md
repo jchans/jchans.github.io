@@ -24,9 +24,9 @@ tags:
 
 ## 其他連結
 
-- [噗浪](https://www.plurk.com/laohanj)
 - [twitch](https://www.twitch.tv/laohanj)
 - [YouTube](https://www.youtube.com/@laohanj)
+- [噗浪](https://www.plurk.com/laohanj)
 
 ### 筆記與草稿的去處
 
