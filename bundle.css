@@ -276,8 +276,4 @@ blockquote p:last-child {
   .content-block {
     flex: unset;
   }
-
-  img {
-    width: 100%;
-  }
 }
