@@ -12,7 +12,7 @@ show: false
 
 ---
 
-[{{ journal.data.title }}]({{ journal.url }})
+[{{ journal.date | date: "%Y-%m-%d" }}]({{ journal.url }})＞{{ journal.data.preview }}
 
 {% endif %}
 
