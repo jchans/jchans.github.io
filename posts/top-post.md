@@ -12,7 +12,12 @@ tags:
 - Email: dragonicnotes @ gmail
 - [臉書頁面](https://www.facebook.com/DragonicNotes)
 - [IG](https://www.instagram.com/laohanj)
+
+## 其他連結
+
 - [噗浪](https://www.plurk.com/laohanj)
+- [twitch](https://www.twitch.tv/laohanj)
+- [YouTube](https://www.youtube.com/@laohanj)
 
 ### 筆記與草稿的去處
 
