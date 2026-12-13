@@ -241,7 +241,7 @@ blockquote p:last-child {
 }
 
 .portrait-image {
-  width: 100%;
+  width: 10rem;
   border-radius: 50%;
 
   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;

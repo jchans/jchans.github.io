@@ -5,6 +5,12 @@ preview: "目前應該是「關於老翰」的簡介置頂文"
 tags:
 ---
 
+<!-- 頭像照片 -->
+<!-- 備註：大部分的時候不想用 html 語法，這裡是個例外 -->
+<div align="center">
+  <img class="portrait-image" src="/assets/images/by-people/laohanj_370x370.jpg" alt="老翰照片">
+</div>
+
 - TRPG 愛好者
 - 成長於 1990 年代，已步入中年（ 40+ ）
 - 輕度鋼彈迷
