@@ -9,7 +9,7 @@ show: false
 {% assign journals = collections.journal | reverse %}
 {% assign count = 0 %}
 {% for journal in journals %}
-{% if journal.data.show != false and count < 5 %}
+{% if journal.data.show != false and count < 3 %}
 {% assign count = count | plus: 1 %}
 
 ---
