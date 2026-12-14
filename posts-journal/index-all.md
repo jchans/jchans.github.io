@@ -12,7 +12,7 @@ show: false
 
 ---
 
-[{{ journal.date | date: "%Y-%m-%d" }}]({{ journal.url }}) ☺ {{ journal.data.preview }}
+[{{ journal.date | date: "%Y-%m-%d" }}]({{ journal.url }}) ＊ {{ journal.data.preview | default: "無摘要" }}
 
 {% endif %}
 
