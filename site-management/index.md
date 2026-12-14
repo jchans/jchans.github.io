@@ -12,6 +12,7 @@ tag: post
 
 - 就我目前的寫作習慣與整理檔案的方式，也許 Eleventy 對我來說是比較適合的工具？
 - [工具筆記待整理](tool-notes-all)
+- 這個靜態網站的 CSS 用 Claude Code 整理過。本來是我自己寫，但我寫得東拼西湊，後來還是決定請 AI 調整看看，覺得還算順眼，就先沿用了。2026-12-14
 
 ## 文章中放圖片
 
@@ -83,3 +84,4 @@ long long long long long long long long long long long long long long long long 
 ## log
 
 - 2025-11-20 ，把這 Eleventy 做的靜態頁面整理好，今天開始慢慢把一些寫的東西集中、搬過來吧。
+- 2026-12-14 ，把 bundle.css 給 Claude Code 整理過。
