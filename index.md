@@ -34,14 +34,16 @@ layout: layouts/layout.html
 
 ![自己畫的，正要進入地城的冒險者們](/assets/images/by-people/dungeon23_cover.jpg)
 
----
-
 {% for post in collections.post reversed %}
+
+{% if post.data.show != false %}
 
 ---
 
 ## {{ post.data.title }}
 
 {{ post.content }}
+
+{% endif %}
 
 {% endfor %}
