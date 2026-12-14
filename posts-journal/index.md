@@ -1,5 +1,5 @@
 ---
-title: 雜記
+title: 每日雜記
 date: 2025-11-20
 show: false
 ---
