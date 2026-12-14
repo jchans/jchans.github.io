@@ -1,77 +1,67 @@
-.lxgw-marker-gothic-regular {
-  font-family: "LXGW Marker Gothic", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+/* =========================================================
+   老翰記事本 bundle.css
+   順序：變數 → 基本 → 文字 → 連結 → 清單 → 區塊 → 版面 → 首頁 → 手機
+   ========================================================= */
+
+/* 請 Claude Code 整理過 */
+
+/* ---------- 變數：換色只改這裡 ---------- */
+:root {
+  --bg: #a08a7e; /* 外圍灰棕 */
+  --paper: floralwhite; /* 內容卡片米白 */
+  --nav: #7e83a0; /* 導覽列灰紫 */
+  --muted: gray; /* 副標題 */
+  --line: #ccc; /* 分隔線 */
+  --quote-bg: #ddd; /* 引言底色 */
+  --code-bg: #333; /* 程式碼底色 */
+  --code-text: lightgreen;
+
+  --link: #4b5180; /* 深灰紫，在米白底上對比約 7:1 */
+  --link-visited: #7a4f3f; /* 暖棕，對比約 6.7:1 */
+
+  --space: 1rem; /* 段落、清單、引言之間的間距 */
+  --radius: 5px;
+
+  --font-title: "LXGW Marker Gothic", sans-serif;
 }
 
-.site-title {
-  font-family: "LXGW Marker Gothic", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 3rem;
-
-  margin-block-end: 0.8rem;
-}
-
-.site-subtitle {
-  font-size: 1rem;
-
-  margin-block-end: 0.8rem;
-}
-
-h1 {
-  font-family: "LXGW Marker Gothic", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-hr {
-  display: block;
-  height: 1px;
-  border: 0;
-  border-top: 1px solid #ccc;
-  margin: 1rem 0;
-  padding: 0;
-}
-
-/* Code below to be checked */
-
+/* ---------- 基本 ---------- */
 html {
-  overflow-y: scroll;
-}
-
-img {
-  width: 100%;
-  height: auto;
-
-  border-radius: 5px;
+  overflow-y: scroll; /* 一直留著捲軸，換頁時版面不會左右跳 */
 }
 
 body {
   display: flex;
   justify-content: center;
-
-  /* background-color: CadetBlue; */
-  background-color: #a08a7e;
+  background-color: var(--bg);
 }
 
-h1.page-title > a {
-  color: #000;
+img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
 }
 
-/* claude 建議的修改 start */
-/* 內文行高固定，中英混排時每行一樣高 */
+/* ---------- 文字 ---------- */
 main {
-  line-height: 1.75;
+  line-height: 1.75; /* 固定行高，中英混排時每行一樣高 */
 }
 
-/* 段落、清單、引言、程式碼區塊：用同一個間距 */
-p,
-ul,
-ol,
-blockquote,
-pre {
-  margin-block: 0 1rem;
+h1,
+.site-title {
+  font-family: var(--font-title);
+  font-weight: 400;
+}
+
+.site-title {
+  font-size: 3rem;
+  margin-block-end: 0.8rem;
+}
+
+.site-subtitle {
+  font-size: 1rem;
+  color: var(--muted);
+  margin-block-end: 0.8rem;
 }
 
 /* 標題：上面空多、下面空少，看得出屬於下面那段 */
@@ -85,34 +75,20 @@ h4 {
   margin-block: 1.25rem 0.4rem;
 }
 
-/* 清單 */
+/* 段落、清單、引言、程式碼區塊：上面 0，下面統一一個間距 */
+p,
 ul,
-ol {
-  padding-left: 1.5em;
-}
-ol {
-  padding-left: 2em; /* 數字到 10 以上時不會擠出去 */
-}
-li + li {
-  margin-top: 0.4rem; /* 項目之間留一點空，長項目才分得開 */
+ol,
+blockquote,
+pre {
+  margin-block: 0 var(--space);
 }
 
-/* 巢狀清單：不要上下多空一塊，跟一般項目的間距一樣 */
-li > ul,
-li > ol {
-  margin-block: 0.4rem 0;
+p {
+  text-align: justify;
 }
 
-/* 項目符號用導覽列的灰紫，淡一點 */
-li::marker {
-  color: #7e83a0;
-}
-
-:root {
-  --link: #4b5180; /* 深灰紫，跟導覽列 #7e83a0 同色系，在米白底上對比約 7:1 */
-  --link-visited: #7a4f3f; /* 暖棕，跟外圍 #a08a7e 同色系，對比約 6.7:1 */
-}
-
+/* ---------- 連結 ---------- */
 a {
   color: var(--link);
   text-decoration-line: underline;
@@ -137,203 +113,114 @@ a:focus-visible {
   border-radius: 2px;
 }
 
-/* 導覽列和標題連結不要底線 */
-.cat-item > a,
-h1.page-title > a {
-  text-decoration: none;
+/* ---------- 清單 ---------- */
+ul,
+ol {
+  padding-left: 1.5em;
 }
 
-/* 導覽列 hover 時給一點回饋 */
-.cat-item > a:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.3em;
+ol {
+  padding-left: 2em; /* 數字到 10 以上時不會擠出去 */
 }
-/* claude 建議的修改 end */
 
-p {
-  text-align: justify;
+li + li {
+  margin-top: 0.4rem; /* 項目之間留一點空，長項目才分得開 */
+}
+
+/* 巢狀清單：前後間距跟一般項目一樣 */
+li > ul,
+li > ol {
+  margin-block: 0.4rem 0;
+}
+
+li::marker {
+  color: var(--nav);
+}
+
+/* ---------- 區塊：引言、程式碼、分隔線 ---------- */
+blockquote {
+  margin-inline: 0;
+  padding: 1rem;
+  background: var(--quote-bg);
+  border-radius: var(--radius);
+}
+
+blockquote > :last-child {
+  margin-bottom: 0; /* 引言框底部不多空一段 */
 }
 
 pre {
-  margin: 0;
   padding: 1rem;
-
-  border-radius: 5px;
-
   overflow-x: auto;
-  background: #333333;
+  background: var(--code-bg);
+  border-radius: var(--radius);
 }
+
 pre > code {
-  color: lightgreen;
+  color: var(--code-text);
 }
 
-blockquote {
-  margin: 0;
-  padding: 1rem;
-  background: #dddddd;
-
-  border-radius: 5px;
-}
-blockquote,
-p {
-  margin-top: 1rem;
-}
-blockquote p:first-child {
-  margin-top: 0;
-}
-blockquote p:last-child {
-  margin-bottom: 0;
+hr {
+  height: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 1rem 0;
 }
 
+/* ---------- 版面：卡片和導覽列 ---------- */
 .page-container {
-  width: 800px;
+  box-sizing: border-box; /* padding 算在寬度裡，手機才不會左右滑 */
+  width: 100%;
+  max-width: 800px;
   padding: 2rem;
   border-radius: 15px;
   overflow-x: hidden;
-
-  background-color: FloralWhite;
-}
-
-.site-subtitle {
-  color: gray;
-}
-
-.back-button-text {
-  margin-top: 5rem;
-}
-
-.back-button {
-  display: flex;
-  flex-direction: column;
-
-  width: 3rem;
-  height: 3rem;
-  border-radius: 50% 50%;
-  background-color: CadetBlue;
-
-  text-align: center;
-}
-
-.back-button-text > a:link {
-  color: FloralWhite;
-}
-
-.back-button-text > a:visited {
-  color: FloralWhite;
-}
-
-.back-button-text-position {
-  position: relative;
-  top: -0.05rem;
-  text-align: center;
+  background-color: var(--paper);
 }
 
 .site-categories {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-
-  /* margin-left: 0.1rem;
-  margin-right: 0.1rem; */
-  width: 100%;
-  border-radius: 5px;
-
-  /* background: CadetBlue; */
-  background-color: #7e83a0;
+  border-radius: var(--radius);
+  background-color: var(--nav);
 }
 
-.site-categories > .cat-item {
-  /* color: floralwhite; */
+.cat-item {
   display: flex;
   align-items: center;
-  font-weight: 900;
   margin: 0.5rem;
   padding: 0.5rem;
+  font-weight: 900;
 }
 
-.cat-item > a:link {
-  color: floralwhite;
-}
-
+.cat-item > a:link,
 .cat-item > a:visited {
-  color: floralwhite;
+  color: var(--paper);
+  text-decoration: none;
 }
 
-.item-disabled {
-  color: SlateGrey;
+.cat-item > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
 }
 
+/* 目前所在頁（模板裡還沒啟用） */
 .item-selected {
   background-color: black;
-  border-radius: 5px;
+  border-radius: var(--radius);
 }
 
-.content-body {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.content-block-full {
-  display: flex;
-  /* flex: 1; */
-  flex-basis: 100%;
-  flex-direction: column;
-  text-align: justify;
-  line-height: 1.5rem;
-  margin: 0.5rem;
-}
-
-.content-block-full > img {
-  width: 100%;
-}
-
-.content-block {
-  flex: 1 1 40%;
-  text-align: justify;
-  line-height: 1.5rem;
-  margin: 0.5rem;
-}
-
-.image-frame {
-  width: 10rem;
-
-  align-self: center;
-}
-
+/* ---------- 首頁 ---------- */
 .portrait-image {
   width: 10rem;
   border-radius: 50%;
-
-  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0 5px 15px;
 }
 
-.image-in-essay {
-  width: 90%;
-  align-self: center;
-  margin-top: 2rem;
-  margin-bottom: 2rem;
-}
-
-.span-text-bold-darkred {
-  font-weight: bold;
-  color: darkred;
-}
-
-.text-footnote {
-  font-size: 0.8rem;
-}
-
-.text-quote {
-  background-color: #dddddd;
-}
-
-/* On screens that are 768px or less, set the background color to blue */
+/* ---------- 手機 ---------- */
 @media screen and (max-width: 768px) {
   .page-container {
-    width: 100%;
-  }
-
-  .content-block {
-    flex: unset;
+    padding: 1.25rem; /* 窄螢幕留多一點內容寬度 */
   }
 }

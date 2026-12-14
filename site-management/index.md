@@ -64,7 +64,7 @@ https://www.11ty.dev/docs/collections/
 {% endraw %}
 ```
 
-目前 nunjuck 的語法是用以下方式去寫，但可能有更好的作法，待研究（25-1125）。
+目前 Liquid 的語法是用以下方式去寫，但可能有更好的作法，待研究（25-1125）。
 
 - https://github.com/11ty/eleventy/issues/791
 
