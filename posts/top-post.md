@@ -12,9 +12,7 @@ tags:
 </div>
 
 - TRPG 愛好者
-- 成長於 1990 年代，已步入中年（ 40+ ）
-- 輕度鋼彈迷
-- 2027 年要做的事情構想中……
+- 喜歡一些科幻或奇幻作品例如鋼彈、星際大戰、 Star Trek 、魔戒（包含哈比人與三部曲）、龍槍等等
 
 ## 聯絡方式
 
@@ -27,6 +25,7 @@ tags:
 - [twitch](https://www.twitch.tv/laohanj)
 - [YouTube](https://www.youtube.com/@laohanj)
 - [噗浪](https://www.plurk.com/laohanj)
+- [Level 1 Game Jam ](https://level1gamejam.itch.io/)
 
 ### 筆記與草稿的去處
 
