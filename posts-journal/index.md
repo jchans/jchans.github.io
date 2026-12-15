@@ -4,7 +4,7 @@ date: 2025-11-20
 show: false
 ---
 
-26-1212 繼續每天寫
+希望每天都寫點雜記，只會貼能公開的東西。
 
 {% assign journals = collections.journal | reverse %}
 {% assign count = 0 %}

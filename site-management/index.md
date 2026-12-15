@@ -1,5 +1,5 @@
 ---
-title: 管理備忘
+title: 網誌管理備忘
 preview: 一些寫法的備忘
 tag: post
 ---
@@ -83,5 +83,6 @@ long long long long long long long long long long long long long long long long 
 
 ## log
 
-- 2025-11-20 ，把這 Eleventy 做的靜態頁面整理好，今天開始慢慢把一些寫的東西集中、搬過來吧。
+- 2026-12-15 ，把網站標題從「老翰記事本」改成「老翰點踢打不溜」，好像有點重要？記一下。
 - 2026-12-14 ，把 bundle.css 給 Claude Code 整理過。
+- 2025-11-20 ，把這 Eleventy 做的靜態頁面整理好，今天開始慢慢把一些寫的東西集中、搬過來吧。
