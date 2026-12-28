@@ -28,23 +28,10 @@ layout: layouts/layout.html
 - [YouTube](https://www.youtube.com/@laohanj)
 - [噗浪](https://www.plurk.com/laohanj)
 - [Level 1 Game Jam ](https://level1gamejam.itch.io/)
+- [大坪林玩具箱](https://learn.laohanj.tw/)
 
 ### 筆記與草稿的去處
 
 - TRPG：[老翰的地下城v2](https://laohanj.blogspot.com/)
 
 ![自己畫的，正要進入地城的冒險者們](/assets/images/by-people/dungeon23_cover.jpg)
-
-{% for post in collections.post reversed %}
-
-{% if post.data.show != false %}
-
----
-
-## {{ post.data.title }}
-
-{{ post.content }}
-
-{% endif %}
-
-{% endfor %}
